@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.2.9](https://github.com/OctopusDeploy/deploy-release-action/compare/v4.2.8...v4.2.9) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** bump follow-redirects from 1.16.1 to 1.16.3 ([#380](https://github.com/OctopusDeploy/deploy-release-action/issues/380)) ([3217047](https://github.com/OctopusDeploy/deploy-release-action/commit/32170470b183361f8c8f0bdea5da99306b15c221))
+* **deps:** update dependency @actions/core to v3.0.1 ([#307](https://github.com/OctopusDeploy/deploy-release-action/issues/307)) ([065b76f](https://github.com/OctopusDeploy/deploy-release-action/commit/065b76ff50ebea3dc4d5bd5d2bea3b1196cce463))
+
 ## [4.2.8](https://github.com/OctopusDeploy/deploy-release-action/compare/v4.2.7...v4.2.8) (2026-10-28)
 
 
